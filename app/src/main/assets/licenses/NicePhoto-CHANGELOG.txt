@@ -1,0 +1,27 @@
+Changes made by NicePhoto to the LUTs in this repository
+==========================================================
+
+Format: every LUT is a 33x33x33 3D LUT stored as "LUT1" + uint32 LE size + size^3 x RGB uint16 LE,
+red varying fastest (same order as .cube). Input and output are sRGB (gamma encoded).
+
+spektrafilm (Andrea Volpato, CC BY-SA 4.0) - 14 LUTs
+  - Exported with spektrafilm-lut 0.3.4 (sRGB in / sRGB out, 33^3, one default print paper per film).
+  - Modified: a linear-light exposure gain is applied before the LUT so that sRGB mid-gray 0.466
+    maps to 0.466 (the original sRGB-input LUT overexposes by about 1.5 EV). Resampled to 16-bit.
+  - Not included: the 4 reversal profiles (exported through a negative print paper, the result is inverted)
+    and the 2 Portra 800 push variants.
+  - Modified by NicePhoto.
+
+Spectral Film LUT (Jan Lohse, MIT) - 39 LUTs
+  - Generated locally with spectral_film_lut 0.18.13. Mid-gray matched the same way.
+  - Default print paper per type: Fuji negatives -> Fuji Crystal Archive DPII; cinema negatives -> Kodak Vision 2383;
+    black-and-white -> Kodak Polymax Fine-Art Grade 2; other negatives -> Kodak Portra Endura; reversal / instant: no print.
+  - Not included: development / push / alt variants.
+
+All sources (2026-10-23): files renamed from film names to neutral codes, grouped by category
+(luts/<category>/<code>_<source>[_<variant>].lut16). Contents unchanged. manifest.json maps each code to the film.
+
+RawTherapee Film Simulation Collection 2015-09-20 (Pat David et al., CC BY-SA 4.0) - 101 LUTs
+  - Resampled from the 144^3 Hald CLUT PNGs to 33^3, 16-bit. Colors not changed.
+  - Not included: pushed / pulled / Alt variants, the CreativePack-1 looks.
+  - Resampled by NicePhoto.

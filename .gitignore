@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+__pycache__/
+*.keystore
+*.jks
+*.apk
+*.aab
+keystore.properties
+signing.properties
+.env
+.env.*
+/bugs and changes.md

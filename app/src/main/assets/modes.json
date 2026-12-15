@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Plastic Blue",
+    "lut": "Sera Cobalt",
+    "effects": {
+      "exposure": 15,
+      "highlights": -25,
+      "shadows": 10,
+      "vibrance": 30,
+      "blueSaturation": 35,
+      "warmth": -15,
+      "clarity": 10,
+      "bloom": 15,
+      "glowThreshold": 90,
+      "grain": 8
+    },
+    "capture": {
+      "ratio": "4:5",
+      "kelvin": 4800,
+      "isoMax": 320,
+      "metering": "Highlight"
+    }
+  },
+  {
+    "name": "Chungking Step",
+    "lut": "Sera Chungking",
+    "effects": {
+      "redSaturation": 20,
+      "greenSaturation": 20,
+      "halation": 40,
+      "bloom": 25,
+      "vignette": 20,
+      "grain": 18
+    },
+    "capture": {
+      "ratio": "16:9",
+      "kelvin": 3600,
+      "stepPrint": true
+    }
+  },
+  {
+    "name": "Cyber Glare",
+    "lut": "Sera Neon Noir",
+    "effects": {
+      "chroma": 15,
+      "streak": 40,
+      "bloom": 45,
+      "glowThreshold": 80,
+      "contrast": 25,
+      "blacks": -20,
+      "grain": 12
+    },
+    "capture": {
+      "kelvin": 4200,
+      "isoMax": 1600,
+      "slowestShutter": 60,
+      "ev": -0.7
+    }
+  },
+  {
+    "name": "Dead Flowers",
+    "lut": "Sera Olive Dark",
+    "effects": {
+      "exposure": -35,
+      "shadows": -15,
+      "highlights": -10,
+      "clarity": 20,
+      "vibrance": 20,
+      "tint": -8,
+      "roundVignette": 35,
+      "grain": 10
+    },
+    "capture": {
+      "lens": "Macro",
+      "metering": "Spot",
+      "peaking": true
+    }
+  },
+  {
+    "name": "Fallen Angel B&W",
+    "lut": "Sera Mono Crush",
+    "effects": {
+      "barrel": 12,
+      "contrast": 40,
+      "blacks": -10,
+      "bloom": 30,
+      "whiteHalation": 20,
+      "redMono": 100,
+      "vignette": 25,
+      "coarseGrain": 30
+    },
+    "capture": {
+      "lens": "Ultrawide",
+      "slowestShutter": 30,
+      "flash": true,
+      "ev": -0.3
+    }
+  }
+]
